@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>codária | Soluções Tech</title>
+    <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self' 'unsafe-eval' 'unsafe-inline' cdn.tailwindcss.com; style-src 'self' 'unsafe-inline' fonts.googleapis.com; font-src fonts.gstatic.com; img-src 'self' data:; connect-src 'self' api.web3forms.com; form-action https://api.web3forms.com;">
+    <meta name="description"
+        content="A codária desenvolve soluções tecnológicas sob medida em Ciência de Dados, Inteligência Artificial e Automações para pequenas e médias empresas.">
+    <meta name="keywords"
+        content="codária, ciência de dados, inteligência artificial, automação, desenvolvimento de software, curitiba, dados, ia, pme">
+    <meta name="author" content="codária">
+    <link rel="canonical" href="https://codaria.tech/">
+
+    <link rel="icon" type="image/png" href="./assets/imagens/favicon/favicon-1.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="./assets/js/tailwind.config.js"></script>
+    <link rel="stylesheet" href="./assets/style.css">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "codária",
+        "legalName": "FERRER & SANTI TECNOLOGIA LTDA",
+        "url": "https://codaria.tech",
+        "logo": "https://codaria.tech/assets/imagens/logo/logo-1.png",
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "email": "oi@codaria.tech",
+            "contactType": "customer service"
+        },
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Curitiba",
+            "addressRegion": "PR",
+            "addressCountry": "BR"
+        },
+        "sameAs": [
+            "https://www.linkedin.com/company/codaria-tech",
+            "https://instagram.com/codaria.tech",
+            "https://github.com/codaria-tech"
+        ]
+    }
+    </script>
+</head>
+
+<body class="bg-brand-dark text-brand-light font-sans antialiased tech-grid min-h-screen relative">
+    <a href="#inicio"
+        class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:bg-brand-accent focus:text-brand-dark focus:px-4 focus:py-2 focus:rounded focus:z-[60] focus:font-semibold">
+        Ir para o conteúdo principal
+    </a>
+    <div class="absolute top-[-100px] right-[-100px] glow-bg"></div>
+    <div class="absolute top-[40%] left-[-200px] glow-bg-accent"></div>
+    <div class="absolute bottom-[-100px] right-[-100px] glow-bg"></div>
+    <header class="fixed top-0 left-0 w-full z-50 transition-all duration-300" id="main-header">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#inicio" class="flex items-center gap-3 group">
+                <img src="./assets/imagens/logo/logo-1.png" alt="codária" width="120" height="40"
+                    class="h-10 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.02]">
+            </a>
+            <nav class="hidden md:flex items-center gap-8 font-mono text-sm">
+                <a href="#inicio" class="hover:text-brand-accent transition-colors duration-300">/início</a>
+                <a href="#servicos" class="hover:text-brand-accent transition-colors duration-300">/serviços</a>
+                <a href="#sobre" class="hover:text-brand-accent transition-colors duration-300">/sobre</a>
+                <a href="#contato" class="hover:text-brand-accent transition-colors duration-300">/contato</a>
+                <a href="#contato"
+                    class="border border-brand-accent text-brand-accent hover:bg-brand-accent hover:text-brand-dark px-4 py-2 rounded font-semibold transition-all duration-300">
+                    Orçamento
+                </a>
+            </nav>
+            <button class="md:hidden text-brand-light hover:text-brand-accent focus:outline-none" id="menu-toggle"
+                aria-label="Abrir Menu" aria-expanded="false" aria-controls="mobile-menu">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor">
+                    <use href="./assets/imagens/icons/sprite.svg#icon-menu"></use>
+                </svg>
+            </button>
+        </div>
+        <div class="hidden md:hidden bg-brand-dark/95 border-b border-brand-primary/40 backdrop-blur-lg px-6 py-6 transition-all duration-300"
+            id="mobile-menu">
+            <nav class="flex flex-col gap-4 font-mono text-base">
+                <a href="#inicio" class="hover:text-brand-accent py-2 transition-colors duration-300">/início</a>
+                <a href="#servicos" class="hover:text-brand-accent py-2 transition-colors duration-300">/serviços</a>
+                <a href="#sobre" class="hover:text-brand-accent py-2 transition-colors duration-300">/sobre</a>
+                <a href="#contato" class="hover:text-brand-accent py-2 transition-colors duration-300">/contato</a>
+                <a href="#contato"
+                    class="border border-brand-accent text-brand-accent hover:bg-brand-accent hover:text-brand-dark px-4 py-3 rounded text-center font-semibold transition-all duration-300 mt-2">
+                    Orçamento
+                </a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section id="inicio"
+            class="min-h-screen flex items-center justify-center pt-24 pb-12 px-6 relative overflow-hidden">
+            <div class="absolute inset-0 z-0 opacity-15 hidden lg:block pointer-events-none">
+                <img src="./assets/imagens/araucaria-bg.svg" alt="" loading="lazy" class="w-full h-full">
+            </div>
+
+            <div class="max-w-5xl mx-auto text-center z-10">
+                <div
+                    class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-brand-primary/60 bg-brand-primary/10 text-brand-accent text-xs font-mono mb-8 uppercase tracking-widest float-animation">
+                    <span class="w-2 h-2 rounded-full bg-brand-accent animate-ping"></span>
+                    Soluções Tech
+                </div>
+
+                <h1 class="flex justify-center mb-8">
+                    <img src="./assets/imagens/logo/logo-2.svg" alt="codária" width="480" height="160"
+                        class="h-16 md:h-24 max-w-[90vw] w-auto object-contain drop-shadow-2xl">
+                </h1>
+
+                <p class="text-lg md:text-2xl text-brand-light/95 max-w-3xl mx-auto mb-12 font-light leading-relaxed">
+                    Transformamos dados em estratégia. Soluções sob medida em <span
+                        class="text-brand-accent font-semibold">Ciência de Dados</span> e <span
+                        class="text-brand-accent font-semibold">IA</span> para simplificar e escalar o seu negócio.
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                    <a href="#contato"
+                        class="bg-brand-accent text-brand-dark font-bold px-8 py-4 rounded shadow-lg hover:shadow-brand-accent/20 transition-all duration-300 hover:scale-[1.03] text-lg w-full sm:w-auto">
+                        Fale com um Especialista
+                    </a>
+                    <a href="#servicos"
+                        class="border border-brand-primary text-brand-light/80 hover:text-brand-light px-8 py-4 rounded hover:bg-brand-primary/20 transition-all duration-300 text-lg w-full sm:w-auto font-mono">
+                        /ver_servicos
+                    </a>
+                </div>
+            </div>
+            <div aria-hidden="true"
+                class="absolute bottom-10 left-1/2 -translate-x-1/2 text-brand-light/55 flex flex-col items-center gap-2 font-mono text-xs">
+                <span>rolar para ver</span>
+                <svg class="w-4 h-4 animate-bounce" fill="none" stroke="currentColor">
+                    <use href="./assets/imagens/icons/sprite.svg#icon-scroll"></use>
+                </svg>
+            </div>
+        </section>
+        <section id="servicos" class="py-24 px-6 relative z-10 border-t border-brand-primary/20 bg-brand-dark/40">
+            <div class="max-w-7xl mx-auto">
+                <div class="mb-16 text-center md:text-left">
+                    <span class="font-mono text-brand-accent text-sm uppercase tracking-widest">[ 01 . O Que Fazemos
+                        ]</span>
+                    <h2 class="text-3xl md:text-5xl font-bold mt-2">Nossos Serviços</h2>
+                    <p class="text-brand-light/60 mt-4 max-w-xl">
+                        Desenvolvimento focado em organizar informações e automatizar a sua rotina.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+                    <div class="glass-card p-8 rounded-xl flex flex-col justify-between min-h-[300px]">
+                        <div>
+                            <div
+                                class="w-12 h-12 rounded-lg bg-brand-primary/40 flex items-center justify-center text-brand-accent mb-6 border border-brand-secondary/40">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor">
+                                    <use href="./assets/imagens/icons/sprite.svg#icon-data-science"></use>
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold mb-3 font-mono">Ciência de Dados</h3>
+                            <p class="text-brand-light/75 text-sm leading-relaxed">
+                                Tratamento e análise de dados para que sua empresa tome decisões com base em fatos, não
+                                intuições.
+                            </p>
+                        </div>
+                        <span class="text-xs font-mono text-brand-accent/80 mt-4">#data-science
+                            #business-intelligence #nlp</span>
+                    </div>
+                    <div class="glass-card p-8 rounded-xl flex flex-col justify-between min-h-[300px]">
+                        <div>
+                            <div
+                                class="w-12 h-12 rounded-lg bg-brand-primary/40 flex items-center justify-center text-brand-accent mb-6 border border-brand-secondary/40">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor">
+                                    <use href="./assets/imagens/icons/sprite.svg#icon-ai"></use>
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold mb-3 font-mono">Inteligência Artificial</h3>
+                            <p class="text-brand-light/75 text-sm leading-relaxed">
+                                Modelos preditivos, integração com LLMs para chatbots e agentes autônomos projetados
+                                para a realidade da sua operação.
+                            </p>
+                        </div>
+                        <span class="text-xs font-mono text-brand-accent/80 mt-4">#artificial-intelligence
+                            #machine-learning #gen-ai</span>
+                    </div>
+                    <div class="glass-card p-8 rounded-xl flex flex-col justify-between min-h-[300px]">
+                        <div>
+                            <div
+                                class="w-12 h-12 rounded-lg bg-brand-primary/40 flex items-center justify-center text-brand-accent mb-6 border border-brand-secondary/40">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor">
+                                    <use href="./assets/imagens/icons/sprite.svg#icon-software"></use>
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold mb-3 font-mono">Desenvolvimento de Software</h3>
+                            <p class="text-brand-light/75 text-sm leading-relaxed">
+                                Construção de sistemas web, APIs e integração de dados. Foco em arquitetura limpa,
+                                segurança e alta performance.
+                            </p>
+                        </div>
+                        <span class="text-xs font-mono text-brand-accent/80 mt-4">#custom-software #clean-code
+                            #api</span>
+                    </div>
+                    <div class="glass-card p-8 rounded-xl flex flex-col justify-between min-h-[300px]">
+                        <div>
+                            <div
+                                class="w-12 h-12 rounded-lg bg-brand-primary/40 flex items-center justify-center text-brand-accent mb-6 border border-brand-secondary/40">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor">
+                                    <use href="./assets/imagens/icons/sprite.svg#icon-automations"></use>
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold mb-3 font-mono">Automações</h3>
+                            <p class="text-brand-light/75 text-sm leading-relaxed">
+                                Integração de sistemas (CRM, ERP, planilhas) e automação de tarefas repetitivas. Menos
+                                trabalho manual, mais tempo produtivo para sua equipe.
+                            </p>
+                        </div>
+                        <span class="text-xs font-mono text-brand-accent/80 mt-4">#workflows #integrations #cloud</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="sobre" class="py-24 px-6 relative z-10 border-t border-brand-primary/20">
+            <div class="max-w-4xl mx-auto text-center">
+                <span class="font-mono text-brand-accent text-sm uppercase tracking-widest">[ 02 . Quem Somos ]</span>
+
+                <h2 class="text-3xl md:text-5xl font-bold mt-2 mb-12">Manifesto da codária</h2>
+
+                <div class="glass-card p-8 md:p-12 rounded-2xl border border-brand-primary/40 relative">
+                    <span class="absolute top-4 left-4 font-mono text-xs text-brand-primary/60">&lt;manifesto&gt;</span>
+                    <span
+                        class="absolute bottom-4 right-4 font-mono text-xs text-brand-primary/60">&lt;/manifesto&gt;</span>
+
+                    <p class="text-xl md:text-2xl leading-relaxed text-brand-light font-light italic">
+                        "A codária torna a Ciência de Dados e a Inteligência Artificial acessíveis para pequenas
+                        empresas. Nosso foco é resolver problemas reais: organizamos dados para gerar inteligência,
+                        automatizamos processos manuais e desenvolvemos software sob medida. Tudo isso com agilidade,
+                        código limpo e foco nos seus resultados."
+                    </p>
+                </div>
+                <div class="mt-8 font-mono text-sm text-brand-light/50 flex items-center justify-center gap-2">
+                    <svg class="w-4 h-4 text-brand-accent" fill="currentColor">
+                        <use href="./assets/imagens/icons/sprite.svg#icon-map-marker"></use>
+                    </svg>
+                    <span>Situada em Curitiba - PR</span>
+                </div>
+            </div>
+        </section>
+        <section id="contato" class="py-24 px-6 relative z-10 border-t border-brand-primary/20 bg-brand-dark/40">
+            <div class="max-w-7xl mx-auto">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                    <div class="flex flex-col justify-between">
+                        <div>
+                            <span class="font-mono text-brand-accent text-sm uppercase tracking-widest">[ 03 . Contato
+                                ]</span>
+                            <h2 class="text-3xl md:text-5xl font-bold mt-2 mb-6">Iniciar um Projeto</h2>
+                            <p class="text-brand-light/75 text-lg mb-8 leading-relaxed">
+                                Tem uma ideia ou precisa otimizar a operação da sua empresa?
+                                Preencha o formulário e retornaremos em até 24 horas úteis.
+                            </p>
+                        </div>
+                        <div class="space-y-6 my-8 lg:my-0">
+                            <a href="mailto:oi@codaria.tech"
+                                class="flex items-center gap-4 group p-4 rounded-xl hover:bg-brand-primary/10 border border-transparent hover:border-brand-primary/40 transition-all duration-300">
+                                <div
+                                    class="w-10 h-10 rounded-lg bg-brand-primary/30 flex items-center justify-center text-brand-accent">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor">
+                                        <use href="./assets/imagens/icons/sprite.svg#icon-email"></use>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <span class="block text-xs text-brand-light/50 font-mono">ENVIE UM E-MAIL</span>
+                                    <span
+                                        class="text-brand-light group-hover:text-brand-accent font-semibold transition-colors duration-300">oi@codaria.tech</span>
+                                </div>
+                            </a>
+
+                            <a href="https://wa.me/5541992347955" target="_blank" rel="noopener noreferrer"
+                                class="flex items-center gap-4 group p-4 rounded-xl hover:bg-brand-primary/10 border border-transparent hover:border-brand-primary/40 transition-all duration-300">
+                                <div
+                                    class="w-10 h-10 rounded-lg bg-brand-primary/30 flex items-center justify-center text-brand-accent">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor">
+                                        <use href="./assets/imagens/icons/sprite.svg#icon-whatsapp"></use>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <span class="block text-xs text-brand-light/50 font-mono">CONVERSAR NO
+                                        WHATSAPP</span>
+                                    <span
+                                        class="text-brand-light group-hover:text-brand-accent font-semibold transition-colors duration-300">Iniciar
+                                        conversa</span>
+                                </div>
+                            </a>
+
+                            <div class="flex items-center gap-4 p-4">
+                                <div
+                                    class="w-10 h-10 rounded-lg bg-brand-primary/30 flex items-center justify-center text-brand-accent">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor">
+                                        <use href="./assets/imagens/icons/sprite.svg#icon-sede"></use>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <span class="block text-xs text-brand-light/50 font-mono">SEDE</span>
+                                    <span class="text-brand-light font-semibold">Curitiba - PR</span>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4 p-4 border-t border-brand-primary/20 pt-6">
+                                <a href="https://www.linkedin.com/company/codaria-tech" target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="flex items-center justify-center w-10 h-10 rounded-lg bg-brand-primary/30 text-brand-light hover:text-brand-accent hover:bg-brand-primary/50 transition-all duration-300"
+                                    aria-label="LinkedIn">
+                                    <svg class="w-5 h-5" fill="currentColor">
+                                        <use href="./assets/imagens/icons/sprite.svg#icon-linkedin"></use>
+                                    </svg>
+                                </a>
+                                <a href="https://instagram.com/codaria.tech" target="_blank" rel="noopener noreferrer"
+                                    class="flex items-center justify-center w-10 h-10 rounded-lg bg-brand-primary/30 text-brand-light hover:text-brand-accent hover:bg-brand-primary/50 transition-all duration-300"
+                                    aria-label="Instagram">
+                                    <svg class="w-5 h-5" fill="currentColor">
+                                        <use href="./assets/imagens/icons/sprite.svg#icon-instagram"></use>
+                                    </svg>
+                                </a>
+                                <a href="https://github.com/codaria-tech" target="_blank" rel="noopener noreferrer"
+                                    class="flex items-center justify-center w-10 h-10 rounded-lg bg-brand-primary/30 text-brand-light hover:text-brand-accent hover:bg-brand-primary/50 transition-all duration-300"
+                                    aria-label="GitHub">
+                                    <svg class="w-5 h-5" fill="currentColor">
+                                        <use href="./assets/imagens/icons/sprite.svg#icon-github"></use>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="glass-card p-8 md:p-10 rounded-2xl">
+                        <form action="https://api.web3forms.com/submit" method="POST" id="contact-form"
+                            class="space-y-6">
+                            <input type="hidden" name="access_key" value="6e87b63b-71b4-4ac3-8281-c7e8b6d7dfa5">
+                            <input type="hidden" name="subject" value="Novo contato recebido do site codária">
+                            <input type="hidden" name="from_name" value="Site codária">
+                            <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+                            <input type="hidden" name="_submission_loaded" id="submission-time" value="">
+
+                            <div>
+                                <label for="name"
+                                    class="block text-xs font-mono text-brand-light/70 uppercase mb-2">Nome
+                                    Completo</label>
+                                <input type="text" id="name" name="name" required placeholder="Ex: Ana Silva"
+                                    class="form-input w-full px-4 py-3 rounded-lg text-sm">
+                            </div>
+
+                            <div>
+                                <label for="email"
+                                    class="block text-xs font-mono text-brand-light/70 uppercase mb-2">E-mail
+                                    Corporativo</label>
+                                <input type="email" id="email" name="email" required placeholder="Ex: ana@empresa.com"
+                                    class="form-input w-full px-4 py-3 rounded-lg text-sm">
+                            </div>
+
+                            <div>
+                                <label for="message"
+                                    class="block text-xs font-mono text-brand-light/70 uppercase mb-2">Mensagem</label>
+                                <textarea id="message" name="message" rows="4" required
+                                    placeholder="Fale um pouco sobre o projeto ou a necessidade operacional da sua empresa..."
+                                    class="form-input w-full px-4 py-3 rounded-lg text-sm"></textarea>
+                            </div>
+
+                            <button type="submit" id="submit-btn"
+                                class="w-full bg-brand-accent text-brand-dark font-bold py-3 rounded-lg shadow-lg hover:shadow-brand-accent/20 transition-all duration-300 hover:scale-[1.01]">
+                                Enviar Mensagem
+                            </button>
+                            <div id="form-feedback" class="hidden text-center text-sm font-mono py-2 rounded-lg"></div>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <footer class="py-12 border-t border-brand-primary/10 relative z-10 bg-brand-dark">
+        <div
+            class="max-w-7xl mx-auto px-6 text-center text-xs md:text-sm text-brand-light/55 leading-relaxed font-mono">
+            © 2026 codária | FERRER & SANTI TECNOLOGIA LTDA | CNPJ: 62.920.750/0001-39 | Curitiba - PR
+        </div>
+    </footer>
+    <script src="./assets/js/main.js"></script>
+</body>
+
+</html>

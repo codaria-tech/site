@@ -1,0 +1,42 @@
+<svg width="100%" height="100%" viewBox="0 0 1440 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    :root {
+      --accent: #6E8C2B;
+      --secondary: #335918;
+    }
+    .araucaria-line {
+      stroke: var(--accent);
+      stroke-dasharray: 8;
+      animation: dash 30s linear infinite;
+    }
+    .float-animation {
+      animation: float 6s ease-in-out infinite;
+      transform-origin: center;
+    }
+    @keyframes dash {
+      to {
+        stroke-dashoffset: -1000;
+      }
+    }
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+      100% { transform: translateY(0px); }
+    }
+  </style>
+
+  <!-- Trunk line -->
+  <line x1="720" y1="900" x2="720" y2="200" stroke="#6E8C2B" stroke-width="2" />
+  
+  <!-- Branches curving upwards (Araucária style) with coding nodes -->
+  <path d="M720 700 C 600 650, 400 600, 300 450" stroke="#335918" stroke-width="2" class="araucaria-line"/>
+  <path d="M720 700 C 840 650, 1040 600, 1140 450" stroke="#335918" stroke-width="2" class="araucaria-line"/>
+  <path d="M720 500 C 580 460, 450 400, 380 280" stroke="#335918" stroke-width="2" class="araucaria-line"/>
+  <path d="M720 500 C 860 460, 990 400, 1060 280" stroke="#335918" stroke-width="2" class="araucaria-line"/>
+  
+  <!-- Data nodes -->
+  <circle cx="300" cy="450" r="6" fill="#6E8C2B" class="float-animation"/>
+  <circle cx="1140" cy="450" r="6" fill="#6E8C2B" />
+  <circle cx="380" cy="280" r="6" fill="#6E8C2B" />
+  <circle cx="1060" cy="280" r="6" fill="#6E8C2B" class="float-animation"/>
+</svg>
