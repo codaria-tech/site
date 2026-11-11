@@ -86,9 +86,8 @@
                 .then(function (data) {
                     if (data.success) {
                         submitBtn.textContent = '✓ Mensagem Enviada!';
-                        submitBtn.classList.remove('bg-brand-accent');
-                        submitBtn.classList.add('bg-green-600');
-                        showFeedback('Obrigado! Retornaremos em até 24 horas úteis.', 'success');
+                        submitBtn.classList.add('bg-green-600/40');
+                        showFeedback('Obrigado! Entraremos em contato em breve.', 'success');
                         form.reset();
                         if (timestampField) {
                             timestampField.value = Date.now().toString();
@@ -96,8 +95,7 @@
 
                         setTimeout(function () {
                             submitBtn.textContent = originalText;
-                            submitBtn.classList.remove('bg-green-600');
-                            submitBtn.classList.add('bg-brand-accent');
+                            submitBtn.classList.remove('bg-green-600/40');
                             submitBtn.disabled = false;
                             submitBtn.classList.remove('opacity-70', 'cursor-not-allowed');
                             hideFeedback();
@@ -108,14 +106,12 @@
                 })
                 .catch(function () {
                     submitBtn.textContent = '✗ Erro — tente novamente';
-                    submitBtn.classList.remove('bg-brand-accent');
-                    submitBtn.classList.add('bg-red-600');
+                    submitBtn.classList.add('bg-red-600/40');
                     showFeedback('Não foi possível enviar a mensagem. Tente novamente ou nos contate pelo WhatsApp.', 'error');
 
                     setTimeout(function () {
                         submitBtn.textContent = originalText;
-                        submitBtn.classList.remove('bg-red-600');
-                        submitBtn.classList.add('bg-brand-accent');
+                        submitBtn.classList.remove('bg-red-600/40');
                         submitBtn.disabled = false;
                         submitBtn.classList.remove('opacity-70', 'cursor-not-allowed');
                     }, 4000);
